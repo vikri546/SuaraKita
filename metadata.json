@@ -1,0 +1,9 @@
+{
+  "name": "SuaraKita",
+  "description": "Platform pelaporan masalah warga berbasis AI dengan fitur Suara-ke-Teks dan analisis urgensi otomatis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
